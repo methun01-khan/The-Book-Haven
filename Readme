@@ -1,0 +1,32 @@
+File tree (client/)
+client/
+├── package.json
+├── vite.config.js
+├── postcss.config.js
+├── tailwind.config.js
+├── .env.example
+├── index.html
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── index.css
+    ├── api/
+    │   └── axios.js
+    ├── context/
+    │   └── AuthContext.jsx
+    ├── components/
+    │   ├── Navbar.jsx
+    │   ├── Footer.jsx
+    │   ├── ProtectedRoute.jsx
+    │   ├── Spinner.jsx
+    │   └── ThemeToggle.jsx
+    └── pages/
+        ├── Home.jsx
+        ├── AllBooks.jsx
+        ├── AddBook.jsx
+        ├── MyBooks.jsx
+        ├── BookDetails.jsx
+        ├── UpdateBook.jsx
+        └── Auth/
+            ├── Login.jsx
+            └── Register.jsx
