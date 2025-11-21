@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small layout adjustments */
+body { background-color: var(--bg); }
+.container { max-width: 1200px; margin: 0 auto; }

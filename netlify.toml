@@ -1,0 +1,11 @@
+# Netlify configuration. Adjust `publish` and `command` for your build setup.
+# If your project uses Vite, `publish = "dist"`. If Create React App, `publish = "build"`.
+
+[build]
+  # command = "npm run build"
+  # publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
